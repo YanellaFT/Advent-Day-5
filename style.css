@@ -442,6 +442,63 @@ body {
     margin-top: -150px;
     transform: translateX(15px);
 }
+#list-drawer .paper-note {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    max-height: 100%;
+    overflow-y: auto;
+    box-sizing: border-box;
+    background-color: #f8f1e1;
+    background-image:
+        linear-gradient(
+            90deg,
+            transparent 0px,
+            transparent 26px,
+            rgba(214, 92, 92, 0.45) 26px,
+            rgba(214, 92, 92, 0.45) 28px,
+            transparent 28px
+        ),
+        repeating-linear-gradient(
+            180deg,
+            transparent 0px,
+            transparent 19px,
+            rgba(92, 136, 196, 0.35) 19px,
+            rgba(92, 136, 196, 0.35) 20px
+        );
+    color: #2c1d11;
+    border: 1px solid #d6c39c;
+    border-radius: 3px;
+    padding: 10px 14px 12px 38px;
+    margin-top: 6px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+    transform: rotate(-2deg);
+    font-size: 13px;
+    line-height: 24px;
+}
+#list-drawer .paper-note p {
+    font-weight: 700;
+    color: #4a3219;
+    text-decoration: underline;
+}
+#list-drawer .paper-note ul {
+    list-style: none;
+}
+#list-drawer .paper-note li {
+    position: relative;
+    padding-left: 18px;
+}
+#list-drawer .paper-note li::before {
+    content: "*";
+    position: absolute;
+    left: 0;
+    color: #4a3219;
+    font-size: 13px;
+}
+#list-drawer .paper-note li.done {
+    text-decoration: line-through;
+}
 
 .stage.open-list {
     transform: translateX(-150px);
