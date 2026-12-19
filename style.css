@@ -354,6 +354,43 @@ body {
     transform: translateY(15px);
     transition: transform 0.6s;
 }
+#map-drawer .paper-note {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    max-height: 100%;
+    overflow-y: auto;
+    box-sizing: border-box;
+    background-color: #f8f1e1;
+    background-image:
+        linear-gradient(
+            90deg,
+            transparent 0px,
+            transparent 18px,
+            rgba(214, 92, 92, 0.45) 18px,
+            rgba(214, 92, 92, 0.45) 20px,
+            transparent 20px
+        ),
+        repeating-linear-gradient(
+            180deg,
+            transparent 0px,
+            transparent 15px,
+            rgba(92, 136, 196, 0.35) 15px,
+            rgba(92, 136, 196, 0.35) 16px
+        );
+    color: #2c1d11;
+    border: 1px solid #d6c39c;
+    border-radius: 3px;
+    padding: 6px 10px 6px 26px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+    transform: rotate(1.5deg);
+    font-size: 12px;
+}
+#map-drawer .paper-note p {
+    font-weight: 700;
+    color: #4a3219;
+}
 
 .stage.open-map {
     transform: translateY(-90px);
